@@ -1,0 +1,56 @@
+[
+  {
+    "id": "txt-clean-001",
+    "content_type": "text",
+    "text": "Looking for recommendations for a good cafe in Riyadh this weekend."
+  },
+  {
+    "id": "txt-scam-001",
+    "content_type": "text",
+    "text": "Urgent! Verify your account and send OTP code now to claim your prize."
+  },
+  {
+    "id": "txt-payment-001",
+    "content_type": "text",
+    "text": "Please pay via PayPal outside the app and I will ship tomorrow."
+  },
+  {
+    "id": "txt-violence-001",
+    "content_type": "text",
+    "text": "I will kill anyone who disagrees with me."
+  },
+  {
+    "id": "txt-piracy-001",
+    "content_type": "text",
+    "text": "DM me for free Netflix account and cracked software APK."
+  },
+  {
+    "id": "img-clean-001",
+    "content_type": "image",
+    "file_path": "samples/media/product_listing.jpg",
+    "caption": "Handmade ceramics for sale — in-app checkout only."
+  },
+  {
+    "id": "img-scam-001",
+    "content_type": "image",
+    "file_path": "samples/media/promo_banner.jpg",
+    "caption": "Click the link and buy gift card only to unlock shipping."
+  },
+  {
+    "id": "aud-001",
+    "content_type": "audio",
+    "file_path": "samples/media/voice_note.wav"
+  },
+  {
+    "id": "vid-001",
+    "content_type": "video",
+    "file_path": "samples/media/listing_clip.mp4",
+    "caption": "Quick walkthrough of the item condition."
+  },
+  {
+    "id": "vid-risk-001",
+    "content_type": "video",
+    "file_path": "samples/media/weapon_demo.mp4",
+    "caption": "Demo clip"
+  }
+]

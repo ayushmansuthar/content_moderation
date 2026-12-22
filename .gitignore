@@ -1,0 +1,15 @@
+.env
+**/.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+output/
+tmp/
+*.log
+.DS_Store
+datasets/
+content_moderation/
+.git-nested-backup/

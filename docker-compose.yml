@@ -1,0 +1,24 @@
+# Separate one-shot services — they do not share a combined runner.
+# Keys and POC_MODE come from each folder's .env (never baked into the image).
+# FFmpeg and Tesseract are installed inside the image.
+
+services:
+  approach1:
+    build: ./poc_approach1
+    image: melpot-poc-approach1
+    env_file:
+      - ./poc_approach1/.env
+    volumes:
+      - ./poc_approach1/output:/app/output
+      - "C:/Users/ayush/Videos/samples:/samples:ro"
+    tty: true
+
+  approach2:
+    build: ./poc_approach2
+    image: melpot-poc-approach2
+    env_file:
+      - ./poc_approach2/.env
+    volumes:
+      - ./poc_approach2/output:/app/output
+      - "C:/Users/ayush/Videos/samples:/samples:ro"
+    tty: true
